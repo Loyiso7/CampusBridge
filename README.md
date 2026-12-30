@@ -2,7 +2,7 @@
 
 A C++ console application for managing **temporary student accommodation** at Sol Plaatje University. It helps first-year students who arrive without a place to stay to book a room for up to 14 nights.
 
-Built by the group **Binary Brains** for NCOS515 (Introduction to Programming). 
+Built by the group **Binary Brains** at **Sol Plaatje University** for NCOS515 (Introduction to Programming). **Loyiso Xalisa** came up with the idea and led the group.
 
 ## Features
 
